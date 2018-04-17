@@ -1,6 +1,6 @@
 When designing cloud-based contact center solutions there are many challenges to overcome, and many roads to success.  Most cloud-architects have encountered these problems before, and have used common solutions to remedy them. If you encounter these problems, why recreate a solution when you can use an already proven answer?  Cloud Design Patterns (CDP) are solutions and design ideas for using cloud technology to solve common platform design problems.
 
-With 15+ years of developing pure cloud contact center solutions, Livevox helps customers manage a volume of 9 billion calls a year, while maintaining 99% uptime in a highly regulated industry. It has been a long path and along the way there have been a lot of lessons learned on how to achieve consistent growth and reliability by leveraging open source tools like Opensips, Asterisk and Freeswitch.  
+With 15+ years of developing pure cloud contact center solutions, [Livevox](www.livevox.com) helps customers manage a volume of 9 billion calls a year, while maintaining 99% uptime in a highly regulated industry. It has been a long path and along the way there have been a lot of lessons learned on how to achieve consistent growth and reliability by leveraging open source tools like Opensips, Asterisk and Freeswitch.  
 
 In this document we'll present a curated selection of generic Design-Patterns for implementing cloud solutions in your contact center platform, grouped in four key principles:
 
