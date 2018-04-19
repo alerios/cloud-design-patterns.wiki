@@ -1,0 +1,1 @@
+Curated "Cloud Design Patterns" for Opensips based Platforms
