@@ -20,7 +20,9 @@ What you will learn:
 
 1. [Challenges in cloud based contact center solutions](https://github.com/alerios/cloud-design-patterns/wiki/Challenges-in-cloud-based-contact-center-solutions)
 
-2. [Cloud Design Patterns for Opensips](https://github.com/alerios/cloud-design-patterns/wiki/Cloud-Design-Patterns-for-Opensips)
+2. [Key Cloud Principles](https://github.com/alerios/cloud-design-patterns/wiki/Key-Cloud-Principles)
+
+3. [Cloud Design Patterns for Opensips](https://github.com/alerios/cloud-design-patterns/wiki/Cloud-Design-Patterns-for-Opensips)
 
 * [Auth Delegation](https://github.com/alerios/cloud-design-patterns/wiki/Auth-Delegation)
 * [Automated Testing and Monitoring​](https://github.com/alerios/cloud-design-patterns/wiki/Automated-Testing-and-Monitoring%E2%80%8B)
