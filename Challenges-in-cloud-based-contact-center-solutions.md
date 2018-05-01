@@ -16,4 +16,14 @@ Cloud applications typically encounter variable workloads and peaks in activity.
 
 Cloud applications are exposed on the Internet outside trusted on-premises boundaries. Security is the capability of a system to prevent malicious or accidental actions outside of the designed usage, and to prevent disclosure or loss of information. Applications must be designed and deployed in a way that protects them from malicious attacks, restricts access to only approved users, and protects sensitive data.
 
+---
+
+Most cloud-architects have encountered the same challenges before, and have used common solutions to remedy them. If you encounter the same problems, why recreate a solution when you can use an already proven answer? Cloud Design Patterns (CDP) are solutions and design ideas for using cloud technology to solve common platform design problems.
+
+As any other design pattern, CDP are optimized, reusable solutions to the cloud-architecture problems that we encounter every day. A design pattern is not a vendor or technology specific solution, It is a template that has to be implemented in the correct situation in order to prove useful and effective.
+
+Through the years we have examined different sources of patterns, best practices and principles, so in the following sections we'll present a curated selection of the main generic Design-Patterns for implementing cloud solutions in your contact center platform, following five key principles: 
+
+
+
 (*) Azure Cloud Patterns. Microsoft Azure. Nov 2017 [https://docs.microsoft.com/en-us/azure/architecture/patterns]
