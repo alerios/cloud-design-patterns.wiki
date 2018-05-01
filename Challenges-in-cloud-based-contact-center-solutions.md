@@ -24,6 +24,7 @@ As any other design pattern, CDP are optimized, reusable solutions to the cloud-
 
 Through the years we have examined different sources of patterns, best practices and principles, so in the following sections we'll present a curated selection of the main generic Design-Patterns for implementing cloud solutions in your contact center platform, following five key principles: https://github.com/alerios/cloud-design-patterns/wiki/Key-Cloud-Principles
 
+NEXT: https://github.com/alerios/cloud-design-patterns/wiki/Key-Cloud-Principles
 
-
+---
 (1) Azure Cloud Patterns. Microsoft Azure. Nov 2017 [https://docs.microsoft.com/en-us/azure/architecture/patterns]
