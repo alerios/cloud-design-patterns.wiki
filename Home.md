@@ -33,7 +33,6 @@ What you will learn:
 * [Configuration Sidekick​](https://github.com/alerios/cloud-design-patterns/wiki/Configuration-Sidekick%E2%80%8B)
 * [Domain Sharding](https://github.com/alerios/cloud-design-patterns/wiki/Domain-Sharding)
 * [Dynamic routing rules](https://github.com/alerios/cloud-design-patterns/wiki/Dynamic-routing-rules)
-* [Key Cloud Principles](https://github.com/alerios/cloud-design-patterns/wiki/Key-Cloud-Principles)
 * [Load Balancing Pool​](https://github.com/alerios/cloud-design-patterns/wiki/Load-Balancing-Pool%E2%80%8B)
 * [Scale Out​](https://github.com/alerios/cloud-design-patterns/wiki/Scale-Out%E2%80%8B)
 
