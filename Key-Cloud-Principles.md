@@ -1,10 +1,10 @@
-## 1. CDA: Cattle Driven Architecture, Make things replaceable!
+## 1. CDA: Cattle Driven Architecture, Make things replaceable! ![](https://github.com/alerios/cloud-design-patterns/blob/master/img/CDA.png)
 
 Randy Bias from Cloudscaling talks about a cattle vs pets approach to development and operations(1): Sometimes servers are so business critical that we try to heal them when they fail and patch them or adjust their configuration, we even name them as if they were pets.
 
 In a Cattle Driven Architecture servers are replaceable, like cattle, configuration is never “adjusted” after deployment, if it fails, just terminate it and start a new instance. This is easier to deploy, cheaper to operate, more resilient to failure and scalable.
 
-## 2. DRY: Don't repeat yourself
+## 2. DRY: Don't repeat yourself ![](https://github.com/alerios/cloud-design-patterns/blob/master/img/dry.png)
 
 By having numerous implementation of the same classes, libraries etc., we might be repeating the same mistakes everywhere. Also exposing ourselves to hardships in case of a patch to be applied, since it has to be tested everywhere it has been repeated.
 
@@ -14,7 +14,7 @@ The DRY principle was formulated by Andy Hunt and Dave Thomas in “The Pragmati
 
 With a uniform behavior across the platform, we can work smarter and save time.
 
-## 3. SOA: (micro)Service Oriented Architecture
+## 3. SOA: (micro)Service Oriented Architecture ![](https://github.com/alerios/cloud-design-patterns/blob/master/img/soa.png)
 
 As application complexity increases, a desirable attribute of an IT system is that it can be broken into smaller, loosely coupled components (2).
 
@@ -22,7 +22,7 @@ As a goal, we want the platform to look the same regardless of the data center d
 
 Furthermore, Microservices are “Small”, independent, composable services. The idea is to remove the vendor, remove technology, boil down to the essential service. You access behavior though a defined interface: libraries or APIs. That way the service is implemented once, then it is used by other internal components and public APIs.
 
-## 4. Configuration as Code, Code as Service
+## 4. Configuration as Code, Code as Service ![](https://github.com/alerios/cloud-design-patterns/blob/master/img/codeAaS.png)
 
 Configuration really is like code, it needs to be managed (versioned, deployed, validated) and can be buggy (editing by hand leading to untracked changes and mysterious bugs, duplication leading to more work and mistakes).
 
@@ -38,7 +38,7 @@ You can apply techniques, practices, and tools from software development to make
 
 For example, the deployment service instantiates new Components using a minimal boot strap for start up, then dynamic configuration is accessed via a service. That way configuration of a component is mutable, but the service it provides is immutable.
 
-## 5. CI: Continuous Integration
+## 5. CI: Continuous Integration ![](https://github.com/alerios/cloud-design-patterns/blob/master/img/ci.png)
 
 CI is a software development practice where members of a team integrate their work frequently, usually each person integrates at least daily – leading to multiple integrations per day. Each integration is verified by an automated build (including test) to detect integration errors as quickly as possible (3).
 
@@ -58,7 +58,8 @@ Main practices of Continuous Integration include:
 
 
 ---
-# Cloud Design PAtterns
+# Cloud Design Patterns
+![](https://github.com/alerios/cloud-design-patterns/blob/master/img/design-pattern.png)
 ##What is a Design Pattern?
 * Is an optimized, reusable solution
 * Is not vendor/technology specific
