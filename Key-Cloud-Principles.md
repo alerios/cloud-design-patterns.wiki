@@ -61,7 +61,6 @@ Main practices of Continuous Integration include:
 * Make it easy for everyone to see what’s happening
 
 
-
-(*) Randy Bias, Pets vs. Cattle: The Elastic Cloud Story. Feb 2014. http://cloudscaling.com/blog/cloud-computing/pets-vs-cattle-the-elastic-cloud-story/
-(**)Architecting for the Cloud: AWS Best Practices. Amazon Web Services. February 2016
-(***)Fowler, Martin. “Continuous Integration.” MartinFowler, 01 May 2006, https://www.martinfowler.com/articles/continuousIntegration.html
+(*)Randy Bias, Pets vs. Cattle: The Elastic Cloud Story. Feb 2014. http://cloudscaling.com/blog/cloud-computing/pets-vs-cattle-the-elastic-cloud-story/
+(**) Architecting for the Cloud: AWS Best Practices. Amazon Web Services. February 2016
+(***) Fowler, Martin. “Continuous Integration.” MartinFowler, 01 May 2006, https://www.martinfowler.com/articles/continuousIntegration.html
