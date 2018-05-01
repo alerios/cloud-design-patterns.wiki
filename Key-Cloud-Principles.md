@@ -31,9 +31,7 @@ The goal is to be able to define policies in one place, define new servers/servi
 There are different types of configuration data, and each of them should be managed differently:
 
 - System
-
 - Static
-
 - Dynamic
 
 You can apply techniques, practices, and tools from software development to make your whole infrastructure reusable, maintainable, extensible, and testable.
@@ -58,6 +56,14 @@ Main practices of Continuous Integration include:
 
 * Make it easy for everyone to see what’s happening
 
+
+---
+Each of the following patterns describes the problem it addresses, considerations for applying the pattern, and an example based on Opensips, but applicable to any other technology used in cloud contact center system: 
+
+
+
+
+---
 
 (1)Randy Bias, Pets vs. Cattle: The Elastic Cloud Story. Feb 2014. http://cloudscaling.com/blog/cloud-computing/pets-vs-cattle-the-elastic-cloud-story/
 
