@@ -1,6 +1,6 @@
 ## 1. CDA: Cattle Driven Architecture, Make things replaceable!
 
-Randy Bias from Cloudscaling talks about a cattle vs pets approach to development and operations(*): Sometimes servers are so business critical that we try to heal them when they fail and patch them or adjust their configuration, we even name them as if they were pets.
+Randy Bias from Cloudscaling talks about a cattle vs pets approach to development and operations(1): Sometimes servers are so business critical that we try to heal them when they fail and patch them or adjust their configuration, we even name them as if they were pets.
 
 In a Cattle Driven Architecture servers are replaceable, like cattle, configuration is never “adjusted” after deployment, if it fails, just terminate it and start a new instance. This is easier to deploy, cheaper to operate, more resilient to failure and scalable.
 
@@ -16,7 +16,7 @@ With a uniform behavior across the platform, we can work smarter and save time.
 
 ## 3. SOA: (micro)Service Oriented Architecture
 
-As application complexity increases, a desirable attribute of an IT system is that it can be broken into smaller, loosely coupled components (**).
+As application complexity increases, a desirable attribute of an IT system is that it can be broken into smaller, loosely coupled components (2).
 
 As a goal, we want the platform to look the same regardless of the data center deployment. Components should be vendor (cloud) agnostic and support software defined networking principles: self discovery, self monitoring and provide APIs.
 
@@ -44,7 +44,7 @@ For example, the deployment service instantiates new Components using a minimal 
 
 ## 5. CI: Continuous Integration
 
-CI is a software development practice where members of a team integrate their work frequently, usually each person integrates at least daily – leading to multiple integrations per day. Each integration is verified by an automated build (including test) to detect integration errors as quickly as possible (***).
+CI is a software development practice where members of a team integrate their work frequently, usually each person integrates at least daily – leading to multiple integrations per day. Each integration is verified by an automated build (including test) to detect integration errors as quickly as possible (3).
 
 Main practices of Continuous Integration include:
 
@@ -61,6 +61,6 @@ Main practices of Continuous Integration include:
 * Make it easy for everyone to see what’s happening
 
 
-(*)Randy Bias, Pets vs. Cattle: The Elastic Cloud Story. Feb 2014. http://cloudscaling.com/blog/cloud-computing/pets-vs-cattle-the-elastic-cloud-story/
-(**) Architecting for the Cloud: AWS Best Practices. Amazon Web Services. February 2016
-(***) Fowler, Martin. “Continuous Integration.” MartinFowler, 01 May 2006, https://www.martinfowler.com/articles/continuousIntegration.html
+(1)Randy Bias, Pets vs. Cattle: The Elastic Cloud Story. Feb 2014. http://cloudscaling.com/blog/cloud-computing/pets-vs-cattle-the-elastic-cloud-story/
+(2) Architecting for the Cloud: AWS Best Practices. Amazon Web Services. February 2016
+(3) Fowler, Martin. “Continuous Integration.” MartinFowler, 01 May 2006, https://www.martinfowler.com/articles/continuousIntegration.html
