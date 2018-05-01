@@ -20,9 +20,7 @@ As application complexity increases, a desirable attribute of an IT system is th
 
 As a goal, we want the platform to look the same regardless of the data center deployment. Components should be vendor (cloud) agnostic and support software defined networking principles: self discovery, self monitoring and provide APIs.
 
-Furthermore, Microservices are “Small”, independent, composable services. The idea is to remove
-
-the vendor, remove technology, boil down to the essential service. You access behavior though a defined interface: libraries or APIs. That way the service is implemented once, then it is used by other internal components and public APIs.
+Furthermore, Microservices are “Small”, independent, composable services. The idea is to remove the vendor, remove technology, boil down to the essential service. You access behavior though a defined interface: libraries or APIs. That way the service is implemented once, then it is used by other internal components and public APIs.
 
 ## 4. Configuration as Code, Code as Service
 
