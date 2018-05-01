@@ -17,4 +17,4 @@ What you will learn:
 - A curated selection of generic Cloud Design-Patterns that you can apply in your own architecture
 - Specific tips to build your own cloud solutions using OpenSIPS learning from real case studies
 
-NEXT: https://github.com/alerios/cloud-design-patterns/wiki/Challenges-in-cloud-based-contact-center-solutions
+[NEXT >](https://github.com/alerios/cloud-design-patterns/wiki/Challenges-in-cloud-based-contact-center-solutions)
