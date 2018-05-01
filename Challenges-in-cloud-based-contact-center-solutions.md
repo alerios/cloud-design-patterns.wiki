@@ -1,4 +1,4 @@
-When designing cloud-based contact center solutions there are many challenges to overcome, and many roads to success. The following list summarizes a nice definition of the main challenges from Azure Cloud Patterns(*):
+When designing cloud-based contact center solutions there are many challenges to overcome, and many roads to success. The following list summarizes a nice definition of the main challenges from Azure Cloud Patterns(1):
 
 **1. Reliability**
 
@@ -26,4 +26,4 @@ Through the years we have examined different sources of patterns, best practices
 
 
 
-(*) Azure Cloud Patterns. Microsoft Azure. Nov 2017 [https://docs.microsoft.com/en-us/azure/architecture/patterns]
+(1) Azure Cloud Patterns. Microsoft Azure. Nov 2017 [https://docs.microsoft.com/en-us/azure/architecture/patterns]
