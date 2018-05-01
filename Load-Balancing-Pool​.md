@@ -2,7 +2,7 @@
 Single points of failure can be removed by introducing redundancy, which is having multiple resources for the same task.​
 ​
 ## Solution:​
-Since Call center calls are mostly composed of stateless interactions, resiliency is more important than HA: so redundancy can be active instead of standby.​
+Since Call center calls are mostly composed of short call interactions, resiliency is more important than HA: so redundancy can be active instead of standby.​
 ![](https://github.com/alerios/cloud-design-patterns/blob/master/img/lb.png)
 
 ## Implementation examples:​
