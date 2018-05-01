@@ -16,3 +16,5 @@ What you will learn:
 - Common pitfalls and how to avoid them when designing reliable, scalable, secure Cloud-Based Contact Center solutions that can power billions of customer interactions
 - A curated selection of generic Cloud Design-Patterns that you can apply in your own architecture
 - Specific tips to build your own cloud solutions using OpenSIPS learning from real case studies
+
+NEXT: https://github.com/alerios/cloud-design-patterns/wiki/Challenges-in-cloud-based-contact-center-solutions
