@@ -63,7 +63,7 @@ Main practices of Continuous Integration include:
 
 
 ---
-[NEXT >](https://github.com/alerios/cloud-design-patterns/wiki/Cloud-Design-Patterns)
+[NEXT >](https://github.com/alerios/cloud-design-patterns/wiki/Cloud-Design-Patterns-for-Opensips)
 
 ---
 
