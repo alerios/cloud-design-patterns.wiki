@@ -11,5 +11,6 @@ Keep the Opensips script small, and keep routing rules and parameters as externa
 * You can use OpenSIPS with Redis cache integration to provide extended dynamic routing capabilities: i.e. destination and transformation rules based on other SIP message parameteres
 
 ## Reference:
+TODO: check Interpreter pattern
 http://en.clouddesignpattern.org/index.php/CDP:Inmemory_DB_Cache_Pattern
 https://www.opensips.org/Documentation/Tutorials-KeyValueInterface
